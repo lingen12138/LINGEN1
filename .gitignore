@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 模型权重（通过百度网盘提供，避免超过 GitHub 100MB 单文件限制）
+*.pt
+*.pth
+*.onnx
+*.engine
+weights/
+
+# 训练/评测大体积产物（推理可视化、batch 预测图，仅保留关键图表）
+runs/detect/
+runs/val/
+runs/eval/
+runs/kitti_preds/
+runs/pipeline/predictions/
+runs/comparison/visual_compare/
+
+# 仅保留 runs/train/*/{results.png,results.csv,*.png,confusion_matrix*.png,labels.jpg}
+# 其他 train 副产物排除
+runs/train/*/weights/
+runs/train/*/labels.jpg
+runs/train/*/train_batch*.jpg
+runs/train/*/val_batch*.jpg
+runs/train/*/events.out.tfevents.*
+
+# 临时打包/数据文件
+*.zip
+*.tar
+*.tar.gz
+*.7z
+data/raw/
+data/processed/
+
+# 日志
+*.log
+runs/pipeline/logs/

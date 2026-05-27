@@ -1,0 +1,10 @@
+Model,Class,Metric,Easy,Moderate,Hard
+yolo11s,Car,AP_2D,96.80,96.72,91.53
+yolo11s,Car,AP_BEV,0.00,0.00,0.00
+yolo11s,Car,AP_3D,0.00,0.00,0.00
+yolo11s,Pedestrian,AP_2D,94.39,86.22,79.14
+yolo11s,Pedestrian,AP_BEV,0.73,0.76,0.56
+yolo11s,Pedestrian,AP_3D,0.41,0.39,0.37
+yolo11s,Cyclist,AP_2D,95.49,89.90,87.21
+yolo11s,Cyclist,AP_BEV,0.00,0.00,0.00
+yolo11s,Cyclist,AP_3D,0.00,0.00,0.00

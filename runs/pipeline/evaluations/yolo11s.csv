@@ -1,0 +1,10 @@
+Class,Metric,Easy,Moderate,Hard
+Car,AP_2D,96.80,96.72,91.53
+Car,AP_BEV,0.00,0.00,0.00
+Car,AP_3D,0.00,0.00,0.00
+Pedestrian,AP_2D,94.39,86.22,79.14
+Pedestrian,AP_BEV,0.73,0.76,0.56
+Pedestrian,AP_3D,0.41,0.39,0.37
+Cyclist,AP_2D,95.49,89.90,87.21
+Cyclist,AP_BEV,0.00,0.00,0.00
+Cyclist,AP_3D,0.00,0.00,0.00

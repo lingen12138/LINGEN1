@@ -1,0 +1,49 @@
+# 默认配置文件
+
+# 数据集配置
+dataset:
+  root: "D:/kitti_data"          # KITTI原始数据集路径
+  output: "data/yolo_kitti"   # 转换后YOLO格式路径
+  train_ratio: 0.8            # 训练集比例
+  classes: ["Car", "Pedestrian", "Cyclist"]
+
+# 训练配置
+train:
+  model: "yolov5s"            # 基础模型：yolov5n/s/m/l/x
+  epochs: 100
+  batch_size: 16
+  img_size: 640
+  device: ""                  # "" 自动选择, "cpu", "0" (GPU)
+  workers: 8
+  project: "runs/train"
+  name: "kitti_exp"
+  save_period: 10             # 每N个epoch保存一次
+
+# 推理配置
+detect:
+  weights: "weights/best.pt"
+  conf_thres: 0.25
+  iou_thres: 0.45
+  img_size: 640
+  device: ""
+  project: "runs/detect"
+  name: "exp"
+
+# 3D检测配置
+detect3d:
+  # 各类别平均尺寸 (h, w, l) 单位:米，来自KITTI统计
+  class_dims:
+    Car:        [1.56, 1.63, 3.88]
+    Pedestrian: [1.73, 0.66, 0.84]
+    Cyclist:    [1.74, 0.60, 1.76]
+    Van:        [1.77, 1.90, 5.08]
+    Truck:      [3.26, 2.61, 10.72]
+    Misc:       [1.60, 1.60, 3.50]
+  max_depth: 80.0             # 最大检测深度(米)
+  min_depth: 2.0              # 最小检测深度(米)
+
+# 评估配置
+eval:
+  iou_thres_2d: 0.5
+  iou_thres_3d: 0.5
+  difficulties: [0, 1, 2]     # 0:Easy, 1:Moderate, 2:Hard

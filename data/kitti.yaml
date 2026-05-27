@@ -1,0 +1,8 @@
+names:
+  0: Car
+  1: Pedestrian
+  2: Cyclist
+nc: 3
+path: E:/yolo_kitti
+train: images/train
+val: images/val
